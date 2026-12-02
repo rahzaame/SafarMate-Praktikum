@@ -22,12 +22,10 @@ import 'doa_dan_dzikir_page.dart';
 import 'tips_perjalanan_page.dart';
 import 'tanya_safarmate_ai_page.dart';
 import 'peta_lokasi_page.dart';
-import 'kompas_kiblat_page.dart';
 import 'my_schedule.dart';
 import 'konversi_mata_uang.dart';
 import 'zona_waktu.dart';
 import 'catat_pengeluaran.dart';
-import 'quiz_Page.dart';
 import 'notification_setting.dart';
 import 'admin_booking_page.dart';
 import '../widgets/trip_hero_card.dart';
@@ -687,12 +685,6 @@ class _DashboardPageState extends State<DashboardPage> {
               'Status, dan detail pemesanan',
               _openBookingHistory,
             ),
-            _featureTile(
-              Icons.quiz_outlined,
-              'Kuis Manasik',
-              'Uji pengetahuan manasik dan destinasi',
-              () => _openFeaturePage(const QuizPage()),
-            ),
           ],
         ),
       ),
@@ -834,12 +826,6 @@ class _DashboardPageState extends State<DashboardPage> {
             MaterialPageRoute(builder: (_) => const TanyaSafarMateAiPage()),
           ),
         ),
-        _featureTile(
-          Icons.quiz_outlined,
-          'Kuis Manasik',
-          'Uji pengetahuan manasik dan destinasi',
-          () => _openFeaturePage(const QuizPage()),
-        ),
       ],
     );
   }
@@ -856,16 +842,6 @@ class _DashboardPageState extends State<DashboardPage> {
             Navigator.of(
               context,
             ).push(MaterialPageRoute(builder: (_) => const PetaLokasiPage()));
-          },
-        ),
-        _featureTile(
-          Icons.explore_outlined,
-          'Kompas Kiblat',
-          'Arahkan perangkat untuk membantu menentukan arah',
-          () {
-            Navigator.of(
-              context,
-            ).push(MaterialPageRoute(builder: (_) => const KompasKiblatPage()));
           },
         ),
       ],
